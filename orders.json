@@ -1,0 +1,134 @@
+[
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "xcpHYbHQ",
+        "amount": 5,
+        "status": "pending",
+        "created_at": "2026-03-22T11:43:20.458474"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 1,
+        "status": "pending",
+        "created_at": "2026-03-22T11:46:39.128457"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 8,
+        "status": "pending",
+        "created_at": "2026-03-22T11:47:25.104309"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 5,
+        "status": "pending",
+        "created_at": "2026-03-22T11:55:23.761454"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 1,
+        "successful": 0,
+        "failed": 1,
+        "users_joined": [],
+        "created_at": "2026-03-22T12:18:56.038020"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 1,
+        "successful": 0,
+        "failed": 1,
+        "users_joined": [],
+        "created_at": "2026-03-22T12:19:12.940052"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 1,
+        "successful": 0,
+        "failed": 1,
+        "users_joined": [],
+        "created_at": "2026-03-22T12:19:49.426533"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 1,
+        "successful": 0,
+        "failed": 1,
+        "users_joined": [],
+        "created_at": "2026-03-22T12:20:32.143103"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 1,
+        "successful": 0,
+        "failed": 1,
+        "users_joined": [],
+        "created_at": "2026-03-22T12:21:41.301011"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 1,
+        "successful": 0,
+        "failed": 1,
+        "users_joined": [],
+        "created_at": "2026-03-22T12:33:06.454296"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "RJMbppTz48",
+        "amount": 1,
+        "successful": 0,
+        "failed": 1,
+        "users_joined": [],
+        "created_at": "2026-03-22T12:59:27.737498"
+    },
+    {
+        "user_id": "1482721522744426548",
+        "username": "t58q",
+        "invite_code": "qa5bG5Yg",
+        "amount": 2,
+        "successful": 0,
+        "failed": 2,
+        "users_joined": [],
+        "created_at": "2026-03-22T13:23:02.683044"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "DqwrGPHq",
+        "amount": 1,
+        "successful": 0,
+        "failed": 1,
+        "users_joined": [],
+        "created_at": "2026-03-22T13:23:08.087052"
+    },
+    {
+        "user_id": "1177170992716595202",
+        "username": "h7e6",
+        "invite_code": "AtbM6AGD",
+        "amount": 2,
+        "successful": 0,
+        "failed": 2,
+        "users_joined": [],
+        "created_at": "2026-03-22T13:26:13.799440"
+    }
+]
